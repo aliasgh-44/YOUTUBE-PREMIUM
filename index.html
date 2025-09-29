@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <a href="link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+  </head>
+ <body class="bg-gray-900 text-white flex items-center justify-center min-h-screen">
+
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <h1 class="text-4xl font-bold text-center mb-4">YouTube Plans</h1>
+    <p class="text-center text-gray-400 mb-10">Get more from YouTube with Premium features</p>
+
+    <!-- Pricing Grid -->
+    <div class="grid md:grid-cols-3 gap-10">
+      
+      <!-- Basic Plan -->
+      <div class="bg-gray-800 rounded-xl shadow-lg p-8 hover:scale-105 transition transform">
+        <h2 class="text-xl font-semibold mb-4">Free</h2>
+        <p class="text-4xl font-bold mb-2">$0</p>
+        <p class="text-gray-400 mb-6">No Premium access</p>
+
+        <ul class="space-y-3 text-left">
+          <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Access to Youtube Videos</li>
+          <li class="flex items-center"><i class="fas fa-times text-red-400 mr-3"></i>No Background Play</li>
+          <li class="flex items-center"><i class="fas fa-times text-red-400 mr-3"></i>No Offline Downloads</li>
+          <li class="flex items-center"><i class="fas fa-times text-red-400 mr-3"></i>Ads on all videos</li>
+        </ul>
+
+        <button class="mt-6 w-full py-2 bg-gray-700 hover:bg-gray-600 font-semibold transition">
+          <i class="fas fa-arrow-right mr-2"></i> Continue Free
+        </button>
+      </div>
+
+      <!-- Premium Plan (Highlighted) -->
+      <div class="bg-gradient-to-r from-red-600 to-pink-600 rounded-xl shadow-xl p-4 text-center scale-110 relative">
+        <!-- Badge -->
+        <div class="absolute top-0 right-0 bg-yellow-400 text-black text-sm font-bold px-3 py-1 rounded-bl-lg">
+          Most Popular
+        </div>
+
+        <h2 class="text-2xl font-semibold text-white mb-4">YouTube Premium</h2>
+        <p class="text-white text-5xl font-bold mb-2">$11.99</p>
+        <p class="text-base text-gray-200 mb-6">Per Month</p>
+
+        <ul class="space-y-3 text-left">
+          <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i>Ad-free YouTube</li>
+          <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i>Background Playback</li>
+          <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i>Offline Downloads</li>
+          <li class="flex items-center"><i class="fas fa-check text-white mr-3"></i>YouTube Music Premium</li>
+        </ul>
+
+        <button class="mt-6 w-full py-2 bg-white text-red-600 font-semibold hover:bg-gray-200 transition">
+          <i class="fas fa-crown mr-2"></i> Get Premium
+        </button>
+      </div>
+
+      <!-- Family Plan -->
+      <div class="bg-gray-800 rounded-xl shadow-lg p-8 hover:scale-105 transition transform">
+        <h2 class="text-xl font-semibold mb-4">Family</h2>
+        <p class="text-4xl font-bold mb-2">$17.99 <span class="text-base text-gray-400">/mo</span></p>
+        <p class="text-gray-400 mb-6">Up to 6 accounts</p>
+
+        <ul class="space-y-3 text-left">
+          <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Ad-free YouTube</li>
+          <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Background Play</li>
+          <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>Offline Downloads</li>
+          <li class="flex items-center"><i class="fas fa-check text-green-400 mr-3"></i>YouTube Music + Up to 6 accounts</li>
+        </ul>
+
+        <button class="mt-6 w-full py-2 bg-red-600 hover:bg-red-700 font-semibold transition">
+          <i class="fas fa-users mr-2"></i> Choose Family
+        </button>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
